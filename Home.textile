@@ -1,0 +1,3 @@
+Welcome to the afpasla wiki!
+
+"Database documentation":https://github.com/Jo0kker/afpasla/wiki/DATABASE
